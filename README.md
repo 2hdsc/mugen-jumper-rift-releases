@@ -1,6 +1,6 @@
 # mugen-hogwarts-releases
 
-Releases públicas do **launcher** do Hogwarts (`mugen-hogwarts`). Este repositório só tem binários, publicados nas [GitHub Releases](https://github.com/2hdsc/mugen-hogwarts-releases/releases). Não tem código-fonte aqui.
+Releases públicas do **launcher** do Mugen Jumper Rift (`mugen-jumper-rift`, antes `mugen-hogwarts`). Este repositório só tem binários, publicados nas [GitHub Releases](https://github.com/2hdsc/mugen-hogwarts-releases/releases). Não tem código-fonte aqui.
 
 ## Instalar e jogar
 
@@ -14,7 +14,7 @@ Releases públicas do **launcher** do Hogwarts (`mugen-hogwarts`). Este reposit�
    ```bash
    curl -LO https://github.com/2hdsc/mugen-hogwarts-releases/releases/latest/download/mugen-hogwarts-linux-amd64
    chmod +x mugen-hogwarts-linux-amd64
-   ./mugen-hogwarts-linux-amd64 install --all     # todos os personagens (sem --all vem só o básico)
+   ./mugen-hogwarts-linux-amd64 install --all     # Wezaemon + Meliodas (sem --all vem só o Wezaemon)
    ./mugen-hogwarts-linux-amd64 online --start    # online: Host/Join no menu Network
    ~/mugen-hogwarts/hogwarts-linux                # offline
    ```
@@ -47,7 +47,7 @@ Releases públicas do **launcher** do Hogwarts (`mugen-hogwarts`). Este reposit�
 
    O nome do arquivo não muda nada, e as dicas que o launcher imprime já usam o jeito como você o chamou. `mugen-hogwarts help` lista tudo.
 
-4. **Atualizar o jogo:** `mugen-hogwarts update` (`--all` ou `--pack ID` trazem mais personagens). Ele só baixa o que mudou, e suas configurações em `save/` são mantidas.
+4. **Atualizar o jogo:** `mugen-hogwarts update` (`--all` ou `--pack meliodas` traz o Meliodas). Ele só baixa o que mudou, e suas configurações em `save/` são mantidas.
 
 5. **Atualizar o launcher:** `mugen-hogwarts self-update` baixa a versão nova, confere com o `SHA256SUMS` e troca o próprio arquivo (seja qual for o nome). `self-update --check` só consulta. Até a v0.3.2 o `self-update` só mostrava o link: nessas versões, baixe a nova uma vez à mão.
 
@@ -58,9 +58,11 @@ Releases públicas do **launcher** do Hogwarts (`mugen-hogwarts`). Este reposit�
 
 Outros comandos: `mugen-hogwarts` sem nada é o mesmo que `online --start` (oferece instalar se faltar o jogo); `mugen-hogwarts hash` mostra o hash do build (os dois jogadores precisam do mesmo). Para uma pasta fora do padrão, acrescente `--game-dir DIR`.
 
-Na pasta do jogo, o executável se chama `hogwarts-linux`, `hogwarts-mac` (abre o `Hogwarts.app`) ou `hogwarts-windows.exe`. É o motor oficial do Ikemen GO com outro nome. Instalações antigas ainda têm `Ikemen_GO_Linux`, `I.K.E.M.E.N-Go.app` ou `Ikemen_GO.exe`: o `update` troca para os nomes novos e apaga os antigos.
+Na pasta do jogo, o executável se chama `jumper-rift-linux`, `jumper-rift-mac` (abre o `JumperRift.app`) ou `jumper-rift-windows.exe`. É o motor oficial do Ikemen GO com outro nome. Instalações antigas ainda têm `hogwarts-linux`, `hogwarts-mac`, `Hogwarts.app`, `hogwarts-windows.exe`, `Ikemen_GO_Linux`, `I.K.E.M.E.N-Go.app` ou `Ikemen_GO.exe`: o `update` troca para os nomes novos e apaga os antigos.
 
-Instalações feitas até o launcher v0.3.1 em `~/Hogwarts` continuam funcionando ali: o launcher usa a pasta antiga e mostra como movê-la (`mv ~/Hogwarts ~/mugen-hogwarts`, com o jogo fechado).
+**Pasta da instalação:** o padrão agora é `~/mugen-jumper-rift` (Windows: `%LOCALAPPDATA%\mugen-jumper-rift`). Na primeira vez que o launcher novo roda sem `--game-dir`, ele renomeia a instalação antiga (`~/mugen-hogwarts`, ou `~/Hogwarts` de launchers até a v0.3.1) para a pasta nova e deixa no caminho antigo um link (symlink; junction no Windows) para ela, então atalhos antigos continuam funcionando. Ele só faz isso com o jogo fechado e nunca sobrescreve: se a pasta nova já tiver conteúdo, nada é movido.
+
+**Compatibilidade:** cada Release traz os binários `mugen-jumper-rift-<sistema>-<arquitetura>` e cópias com o nome antigo `mugen-hogwarts-<sistema>-<arquitetura>`, para o `self-update` de launchers antigos. Variáveis `JUMPER_RIFT_*` valem primeiro; `HOGWARTS_*` continua aceito. Os códigos de sala agora são `JR-XXXX`; `HOG-XXXX` continua aceito na entrada.
 
 ## O que vem de onde
 
