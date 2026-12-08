@@ -1,10 +1,10 @@
-# mugen-hogwarts-releases
+# mugen-jumper-rift-releases
 
-Releases públicas do **launcher** do Mugen Jumper Rift (`mugen-jumper-rift`, antes `mugen-hogwarts`). Este repositório só tem binários, publicados nas [GitHub Releases](https://github.com/2hdsc/mugen-hogwarts-releases/releases). Não tem código-fonte aqui.
+Releases públicas do **launcher** do Mugen Jumper Rift (`mugen-jumper-rift`, antes `mugen-hogwarts`). Este repositório só tem binários, publicados nas [GitHub Releases](https://github.com/2hdsc/mugen-jumper-rift-releases/releases). Não tem código-fonte aqui.
 
 ## Instalar e jogar
 
-1. Baixe o launcher do seu sistema na [última Release](https://github.com/2hdsc/mugen-hogwarts-releases/releases/latest):
+1. Baixe o launcher do seu sistema na [última Release](https://github.com/2hdsc/mugen-jumper-rift-releases/releases/latest):
    - Linux (x86_64): `mugen-hogwarts-linux-amd64`
    - Mac Apple Silicon (M1, M2, M3, M4): `mugen-hogwarts-darwin-arm64`
    - Windows: `mugen-hogwarts-windows-amd64.exe`
@@ -12,7 +12,7 @@ Releases públicas do **launcher** do Mugen Jumper Rift (`mugen-jumper-rift`, an
 
    **Linux**
    ```bash
-   curl -LO https://github.com/2hdsc/mugen-hogwarts-releases/releases/latest/download/mugen-hogwarts-linux-amd64
+   curl -LO https://github.com/2hdsc/mugen-jumper-rift-releases/releases/latest/download/mugen-hogwarts-linux-amd64
    chmod +x mugen-hogwarts-linux-amd64
    ./mugen-hogwarts-linux-amd64 install --all     # Wezaemon + Meliodas (sem --all vem só o Wezaemon)
    ./mugen-hogwarts-linux-amd64 online --start    # online: Host/Join no menu Network
@@ -24,7 +24,7 @@ Releases públicas do **launcher** do Mugen Jumper Rift (`mugen-jumper-rift`, an
 
    **Mac (Apple Silicon)**
    ```bash
-   curl -LO https://github.com/2hdsc/mugen-hogwarts-releases/releases/latest/download/mugen-hogwarts-darwin-arm64
+   curl -LO https://github.com/2hdsc/mugen-jumper-rift-releases/releases/latest/download/mugen-hogwarts-darwin-arm64
    chmod +x mugen-hogwarts-darwin-arm64
    xattr -d com.apple.quarantine mugen-hogwarts-darwin-arm64   # só precisa se baixou pelo navegador
    ./mugen-hogwarts-darwin-arm64 install --all
@@ -68,5 +68,5 @@ Na pasta do jogo, o executável se chama `jumper-rift-linux`, `jumper-rift-mac` 
 
 - O launcher sai neste repositório (ver o passo 5 para atualizá-lo).
 - O motor [Ikemen GO v1.0.0](https://github.com/ikemen-engine/Ikemen-GO) (MIT), os arquivos do jogo, os packs de personagens e cenários e o manifest ficam no **Cloudflare R2**. O `install` baixa tudo de lá e confere o sha256 de cada arquivo.
-- O código-fonte do jogo e do launcher é privado, em [2hdsc/mugen-hogwarts](https://github.com/2hdsc/mugen-hogwarts).
+- O código-fonte do jogo e do launcher é privado, em [2hdsc/mugen-jumper-rift](https://github.com/2hdsc/mugen-jumper-rift).
 - Até a v0.2.0 os binários se chamavam `hogwarts-<sistema>-<arquitetura>`.
