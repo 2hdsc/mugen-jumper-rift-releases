@@ -1,10 +1,10 @@
 # Mugen Jumper Rift
 
-Jogo de luta feito no motor Ikemen GO. Este repositório só publica o launcher nas [Releases](https://github.com/2hdsc/mugen-jumper-rift-releases/releases/latest); o launcher instala o jogo e os personagens.
+Fighting game built on the Ikemen GO engine. This repository only publishes the launcher in the [Releases](https://github.com/2hdsc/mugen-jumper-rift-releases/releases/latest); the launcher installs the game and the characters.
 
 ## Linux
 
-1. Baixe e instale:
+1. Download and install:
 
    ```bash
    mkdir -p ~/.local/bin
@@ -13,9 +13,9 @@ Jogo de luta feito no motor Ikemen GO. Este repositório só publica o launcher 
    ~/.local/bin/mugen-jumper-rift install --all
    ```
 
-2. Jogue pelo atalho **Mugen Jumper Rift**, na área de trabalho ou no menu de aplicativos.
+2. Play from the **Mugen Jumper Rift** shortcut, on the desktop or in the applications menu.
 
-3. Se o atalho não aparecer, abra pelo terminal:
+3. If the shortcut doesn't appear, open it from the terminal:
 
    ```bash
    ~/.local/bin/mugen-jumper-rift
@@ -23,7 +23,7 @@ Jogo de luta feito no motor Ikemen GO. Este repositório só publica o launcher 
 
 ## Mac (Apple Silicon: M1, M2, M3, M4)
 
-1. Baixe e instale:
+1. Download and install:
 
    ```bash
    mkdir -p ~/.local/bin
@@ -32,45 +32,45 @@ Jogo de luta feito no motor Ikemen GO. Este repositório só publica o launcher 
    ~/.local/bin/mugen-jumper-rift install --all
    ```
 
-2. Jogue pelo app **Mugen Jumper Rift**, no Launchpad, em Aplicativos ou no atalho da Mesa.
+2. Play from the **Mugen Jumper Rift** app, in Launchpad, in Applications, or via the Desktop shortcut.
 
-3. Se o app não aparecer, abra pelo terminal:
+3. If the app doesn't appear, open it from the terminal:
 
    ```bash
    ~/.local/bin/mugen-jumper-rift
    ```
 
-Se o macOS bloquear, vá em Ajustes do Sistema → Privacidade e Segurança → "Abrir mesmo assim". Mac Intel não é suportado.
+If macOS blocks it, go to System Settings → Privacy & Security → "Open Anyway". Intel Macs are not supported.
 
 ## Windows
 
-1. Baixe o arquivo `mugen-jumper-rift-windows-amd64.exe` da [última Release](https://github.com/2hdsc/mugen-jumper-rift-releases/releases/latest) e dê dois cliques nele.
+1. Download the `mugen-jumper-rift-windows-amd64.exe` file from the [latest Release](https://github.com/2hdsc/mugen-jumper-rift-releases/releases/latest) and double-click it.
 
-2. Na primeira vez, ele pergunta se pode instalar o jogo em `%LOCALAPPDATA%\mugen-jumper-rift` e baixa tudo. Depois disso, abre o jogo.
+2. The first time, it asks whether it can install the game in `%LOCALAPPDATA%\mugen-jumper-rift` and downloads everything. After that, it opens the game.
 
-3. Para jogar de novo, dê dois cliques no mesmo `.exe`. No Windows ainda não há atalho na área de trabalho: é o próprio `.exe` que abre o jogo.
+3. To play again, double-click the same `.exe`. On Windows there is no desktop shortcut yet: the `.exe` itself opens the game.
 
-Se o Windows bloquear o arquivo (SmartScreen), clique em "Mais informações" → "Executar mesmo assim".
+If Windows blocks the file (SmartScreen), click "More info" → "Run anyway".
 
-## Atualizar
+## Update
 
 ```bash
 ~/.local/bin/mugen-jumper-rift self-update
 ~/.local/bin/mugen-jumper-rift update --all
 ```
 
-No Windows, use o mesmo `.exe` no lugar de `~/.local/bin/mugen-jumper-rift`, no PowerShell, dentro da pasta onde ele está.
+On Windows, use the same `.exe` in place of `~/.local/bin/mugen-jumper-rift`, in PowerShell, from inside the folder where it is.
 
-## Desinstalar
+## Uninstall
 
-No Linux, clique com o botão direito no atalho do menu e escolha **Desinstalar o Mugen Jumper Rift**. No Linux e no Mac também dá pelo terminal (apaga o jogo e os atalhos):
+On Linux, right-click the menu shortcut and choose **Uninstall Mugen Jumper Rift**. On Linux and Mac you can also do it from the terminal (deletes the game and the shortcuts):
 
 ```bash
 ~/.local/bin/mugen-jumper-rift uninstall
 ```
 
-No Windows, abra o PowerShell na pasta do `.exe` e rode `.\mugen-jumper-rift-windows-amd64.exe uninstall`. Ele apaga a pasta do jogo em `%LOCALAPPDATA%\mugen-jumper-rift` (pergunta antes e mantém `save/`, a menos que você use `--purge`).
+On Windows, open PowerShell in the `.exe` folder and run `.\mugen-jumper-rift-windows-amd64.exe uninstall`. It deletes the game folder at `%LOCALAPPDATA%\mugen-jumper-rift` (it asks first and keeps `save/`, unless you use `--purge`).
 
 ---
 
-Vindo do Mugen Hogwarts? O launcher novo move a instalação antiga para `~/mugen-jumper-rift` sozinho. Se o seu launcher for da v0.4.0 ou mais antiga, rode `self-update` uma vez antes do `update`.
+Coming from Mugen Hogwarts? Launchers v0.4.x already moved the old installation to `~/mugen-jumper-rift`. If yours is older than v0.4.0, it can no longer update itself: download the new launcher above and run `install` (to keep your settings and replays, copy the old `save/` folder into the new one).
